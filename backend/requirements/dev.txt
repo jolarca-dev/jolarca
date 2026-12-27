@@ -1479,9 +1479,9 @@ sqlparse==0.6.0 \
     --hash=sha256:113c35c75365ab9cc9c7231d68c6428fb11c085fc8e9eb1ad659b7ddbf6cd2b9 \
     --hash=sha256:b861c0288ce2fa56209a9a6412d2e066ac664b3873b89c26c9d8415e8e32996f
     # via django
-stripe==16.0.0 \
-    --hash=sha256:5016068d54aebb43e61b3c377ef45bede4e0b4eb1817d7a12af81630c55a23d2 \
-    --hash=sha256:6a401baf2fc19c59ccb59005e674f8da8fa256e8db319ad8c50292f4cddf8c26
+stripe==17.2.0 \
+    --hash=sha256:6ff18e0ddffdefae2f85171fee0c265c0d572efad3c6462bd3c8afda56efc1ff \
+    --hash=sha256:75c8dff060b32b50fda9d077d02cbc8392828fd462c51b671237521a82ff0919
     # via jol-marketplace-backend (pyproject.toml)
 structlog==26.1.0 \
     --hash=sha256:e081a26d6c373e6d201eca24eede26d8ffab07f88f477822e679183428d3d91e \
